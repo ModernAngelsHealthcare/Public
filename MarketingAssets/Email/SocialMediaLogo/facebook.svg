@@ -1,6 +1,46 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg fill="#000000" width="800px" height="800px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
-<title>facebook</title>
-<path d="M30.996 16.091c-0.001-8.281-6.714-14.994-14.996-14.994s-14.996 6.714-14.996 14.996c0 7.455 5.44 13.639 12.566 14.8l0.086 0.012v-10.478h-3.808v-4.336h3.808v-3.302c-0.019-0.167-0.029-0.361-0.029-0.557 0-2.923 2.37-5.293 5.293-5.293 0.141 0 0.281 0.006 0.42 0.016l-0.018-0.001c1.199 0.017 2.359 0.123 3.491 0.312l-0.134-0.019v3.69h-1.892c-0.086-0.012-0.185-0.019-0.285-0.019-1.197 0-2.168 0.97-2.168 2.168 0 0.068 0.003 0.135 0.009 0.202l-0.001-0.009v2.812h4.159l-0.665 4.336h-3.494v10.478c7.213-1.174 12.653-7.359 12.654-14.814v-0z"></path>
+
+<svg
+   fill="#000000"
+   width="64"
+   height="64"
+   viewBox="0 0 2.56 2.56"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="facebook.svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   inkscape:export-filename="facebook.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.8024916"
+     inkscape:cx="50.133959"
+     inkscape:cy="58.697767"
+     inkscape:window-width="1936"
+     inkscape:window-height="994"
+     inkscape:window-x="0"
+     inkscape:window-y="31"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <title
+     id="title1">facebook</title>
+  <path
+     d="M 2.56,1.2798293 C 2.5599147,0.57299545 1.9869192,0 1.28,0 0.5730808,0 0,0.5730808 0,1.28 0,1.9163297 0.46433715,2.4441718 1.0725847,2.5432702 l 0.00734,0.00103 V 1.6499333 h -0.325036 v -0.370104 h 0.325036 V 0.99798345 C 1.0783035,0.983729 1.07745,0.9671699 1.07745,0.9504401 c 0,-0.24949585 0.2022939,-0.4517898 0.4517898,-0.4517898 0.012035,0 0.023985,5.1e-4 0.035849,0.001365 l -0.00153,-8.538e-5 c 0.1023419,0.00145 0.2013551,0.010499 0.2979781,0.026631 l -0.011439,-0.00162 v 0.314963 H 1.6885996 c -0.00734,-0.001025 -0.015791,-0.00162 -0.024326,-0.00162 -0.1021713,0 -0.185052,0.0827954 -0.185052,0.18505198 0,0.0058 2.56e-4,0.011523 7.699e-4,0.017242 l -8.53e-5,-7.7e-4 v 0.2400214 h 0.354996 l -0.056764,0.370104 H 1.4799039 V 2.5442945 C 2.0955775,2.4440864 2.5599147,1.916159 2.56,1.2798293 Z"
+     id="path1"
+     style="fill:#808080;fill-opacity:1;stroke-width:0.085356" />
 </svg>
